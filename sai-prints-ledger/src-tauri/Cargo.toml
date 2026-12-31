@@ -1,0 +1,31 @@
+[package]
+name = "sai-prints-ledger"
+version = "0.1.0"
+description = "Sai Prints - offline business ledger for a printing business"
+authors = ["Sai Prints"]
+edition = "2021"
+
+[lib]
+name = "sai_prints_ledger_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-opener = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rusqlite = { version = "0.44", features = ["bundled"] }
+
+[target.'cfg(windows)'.dependencies]
+webview2-com = "0.39"
+windows-core = "0.62"
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = 3
+panic = "abort"
+strip = true

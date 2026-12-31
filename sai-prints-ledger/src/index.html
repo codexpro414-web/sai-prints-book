@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sai Prints – Digital Business Ledger</title><meta name="theme-color" content="#1E3A8A"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231E3A8A'/%3E%3Ctext x='16' y='23' font-size='20' font-weight='700' text-anchor='middle' fill='white' font-family='Arial'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<script>try{if(sessionStorage.getItem('saiauth'))document.documentElement.classList.add('in')}catch(e){}</script>
+<div id="login"><form id="lf" autocomplete="off"><h1>Admin</h1><label>Username<input id="lu" placeholder="admin" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" required></label><label>Password<input id="lpw" type="password" placeholder="••••••••" autocomplete="new-password" required></label><button type="submit">Sign in</button><div id="le" role="alert"></div></form></div>
+<div id="app"><aside><div class="logo"><b>S</b><span class="lb">Sai Prints</span></div><nav class="nav" id="nav"></nav><div class="sp"></div><div class="card bizc" style="padding:12px;margin-top:10px"><div class="nm"><div class="av">SP</div><div class="b">Sai Prints</div></div></div></aside>
+<div class="wrap"><div class="top"><div class="sb"><span id="si"></span><input id="gs" placeholder="Search parties…" autocomplete="off" aria-label="Search customers and suppliers"><div class="gsr" id="gsr"></div></div><div class="sp"></div><button class="btn p hm" id="qa"></button><div class="ibtn" id="bell" role="button" tabindex="0" aria-label="Notifications"></div><div class="av hm">SP</div></div><main id="main"></main></div></div>
+<nav id="bn"></nav><div class="sheet" id="sheet"></div><div id="layer"></div>
+<script src="js/api.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

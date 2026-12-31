@@ -1,0 +1,19 @@
+# Personal ledger data created next to Sai Prints.exe - never commit
+/data/
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+
+# Environment files / secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies and build output
+node_modules/
+target/
+dist/
+build/
+sai-prints-ledger/src-tauri/gen/schemas/
+*.log

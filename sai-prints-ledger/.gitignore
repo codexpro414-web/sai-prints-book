@@ -1,0 +1,11 @@
+node_modules/
+src-tauri/target/
+src-tauri/gen/schemas/
+dist/
+*.log
+
+# Local application data (portable database next to the exe) - never commit a user's data
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
